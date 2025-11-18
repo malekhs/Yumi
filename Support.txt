@@ -1,0 +1,19 @@
+Yumi – Support
+
+If you are experiencing any issues with the Yumi app or have questions, you're in the right place.
+
+Contact Support
+Email: malekhussein1@icloud.com
+
+FAQ
+Q: The app is not loading?
+A: Try restarting the app or updating to the latest version.
+
+Q: Is Yumi private?
+A: Yes. All processing happens locally on your device. No data is collected or transmitted.
+
+Privacy Policy
+We do not collect, store, or share any personal data. All app functionality runs on-device.
+
+Website
+This support page is hosted on GitHub Pages.
